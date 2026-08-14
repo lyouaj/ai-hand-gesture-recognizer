@@ -74,20 +74,21 @@ Finger Counting + Gesture Recognition
 Real-Time Result
 
 
-Demo
+## 📸 Demo
 
-A demo image or video will be added soon.
+![AI Hand Gesture Recognizer](demo.png)
 
-Future Improvements
-Add more hand gestures
-Improve gesture accuracy
-Improve left/right hand detection
-Add a graphical user interface
-Add gesture history
-Add more interactive features
+## 🔮 Future Improvements
 
-Author
+- Add more hand gestures
+- Improve gesture accuracy
+- Improve left/right hand detection
+- Add a graphical user interface
+- Add gesture history
+- Add more interactive features
 
-Ilyass Lyouaj
+## 👨‍💻 Author
+
+**Ilyass Lyouaj**
 
 Bachelor in Big Data & Artificial Intelligence
